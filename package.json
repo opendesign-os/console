@@ -1,0 +1,14 @@
+{
+  "name": "console",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "pnpm --filter @console/web dev",
+    "build": "pnpm --filter @console/web build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  }
+}
