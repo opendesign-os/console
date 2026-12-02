@@ -5,9 +5,9 @@ import { Switch } from '@console/shadcn/components/switch'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { Metric, Page, Panel, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Graph from '../../../components/Graph.vue'
-import { history, payload } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { Graph } from '../../../components'
+import { history, payload } from '../../../utils'
 
 const { t } = useI18n()
 

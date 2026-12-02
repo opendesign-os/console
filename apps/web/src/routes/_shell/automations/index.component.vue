@@ -12,8 +12,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/compon
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Metric, Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import { agents, automations, history, payload } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { agents, automations, history, payload } from '../../../utils'
 
 const { t } = useI18n()
 </script>

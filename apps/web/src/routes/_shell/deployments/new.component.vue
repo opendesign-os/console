@@ -10,7 +10,7 @@ import { Switch } from '@console/shadcn/components/switch'
 import { TagsInput, TagsInputInput, TagsInputItem, TagsInputItemDelete, TagsInputItemText } from '@console/shadcn/components/tags-input'
 import { Page } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Section from '../../../components/Section.vue'
+import { Section } from '../../../components'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()

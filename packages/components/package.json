@@ -3,19 +3,19 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./index.ts"
   },
   "scripts": {
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
     "@console/shadcn": "workspace:*",
-    "@unovis/vue": "catalog:",
-    "cn": "catalog:",
-    "vue": "catalog:"
+    "@unovis/vue": "^1.8.1",
+    "cn": "^0.5.2",
+    "vue": "^3.5.46"
   },
   "devDependencies": {
-    "typescript": "catalog:",
-    "vue-tsc": "catalog:"
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.3.14"
   }
 }

@@ -9,8 +9,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from '@console/shadcn/components/sheet'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { Chart, Page, Tag } from '@console/components'
-import { agents, evaluations } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { agents, evaluations } from '../../utils'
 
 const { t } = useI18n()
 

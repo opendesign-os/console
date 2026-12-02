@@ -14,11 +14,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/compon
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Chart, Metric, Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Copyable from '../../../components/Copyable.vue'
-import Section from '../../../components/Section.vue'
-import Snippet from '../../../components/Snippet.vue'
-import { conversations, daily, models, prompt, tools, versions } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { Copyable, Section, Snippet } from '../../../components'
+import { conversations, daily, models, prompt, tools, versions } from '../../../utils'
 
 const { t } = useI18n()
 

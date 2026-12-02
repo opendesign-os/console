@@ -6,9 +6,9 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Switch } from '@console/shadcn/components/switch'
 import { ToggleGroup, ToggleGroupItem } from '@console/shadcn/components/toggle-group'
 import { Page } from '@console/components'
-import Stream from '../../components/Stream.vue'
-import { logs } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { Stream } from '../../components'
+import { logs } from '../../utils'
 
 const { t } = useI18n()
 </script>

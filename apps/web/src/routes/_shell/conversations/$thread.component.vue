@@ -6,10 +6,10 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Copyable from '../../../components/Copyable.vue'
-import { runs, state, transcript } from '../../../samples'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { Copyable } from '../../../components'
+import { runs, state, transcript } from '../../../utils'
 
 const { t } = useI18n()
 

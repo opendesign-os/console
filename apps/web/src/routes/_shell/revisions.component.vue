@@ -10,9 +10,9 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Stream from '../../components/Stream.vue'
-import { build, deployment, revisions } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { Stream } from '../../components'
+import { build, deployment, revisions } from '../../utils'
 
 const { t } = useI18n()
 </script>

@@ -3,7 +3,7 @@ import { Bot } from '@lucide/vue'
 import { CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@console/shadcn/components/command'
 import { useNavigate } from '@tanstack/vue-router'
 import { useI18n } from 'vue-i18n'
-import { agents } from '../../../samples'
+import { agents } from '../../../utils'
 import { useActions, useAreas } from './menu'
 
 const emit = defineEmits<{ done: [] }>()

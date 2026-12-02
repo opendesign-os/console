@@ -10,9 +10,9 @@ import { TagsInput, TagsInputInput, TagsInputItem, TagsInputItemDelete, TagsInpu
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Page } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Section from '../../../components/Section.vue'
-import { graphs, models, tools } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { Section } from '../../../components'
+import { graphs, models, tools } from '../../../utils'
 
 const { t } = useI18n()
 </script>

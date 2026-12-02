@@ -8,9 +8,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/compon
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Graph from '../../components/Graph.vue'
-import { agents, conversations, state } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { Graph } from '../../components'
+import { agents, conversations, state } from '../../utils'
 
 const { t } = useI18n()
 

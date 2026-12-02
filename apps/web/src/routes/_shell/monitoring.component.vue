@@ -6,8 +6,8 @@ import { Switch } from '@console/shadcn/components/switch'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { ToggleGroup, ToggleGroupItem } from '@console/shadcn/components/toggle-group'
 import { Chart, Metric, Page, Panel, Tag } from '@console/components'
-import { agents, daily, hourly } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { agents, daily, hourly } from '../../utils'
 
 const { t } = useI18n()
 

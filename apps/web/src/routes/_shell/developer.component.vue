@@ -4,10 +4,9 @@ import { Button } from '@console/shadcn/components/button'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { Page } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Copyable from '../../components/Copyable.vue'
-import Snippet from '../../components/Snippet.vue'
-import { deployment } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { Copyable, Snippet } from '../../components'
+import { deployment } from '../../utils'
 
 const { t } = useI18n()
 

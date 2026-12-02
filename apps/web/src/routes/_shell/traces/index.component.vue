@@ -8,8 +8,8 @@ import { Tabs, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@console/shadcn/components/toggle-group'
 import { Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import { traces } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { traces } from '../../../utils'
 
 const { t } = useI18n()
 </script>

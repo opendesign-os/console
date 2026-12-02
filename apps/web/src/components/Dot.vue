@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Tone } from '@console/components'
-import { dots } from '../display'
+import { dots } from '../utils'
 
 defineProps<{ tone: Tone }>()
 </script>

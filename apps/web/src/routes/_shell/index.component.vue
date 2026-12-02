@@ -5,10 +5,9 @@ import { Button } from '@console/shadcn/components/button'
 import { Popover, PopoverContent, PopoverTrigger } from '@console/shadcn/components/popover'
 import { Chart, Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import Copyable from '../../components/Copyable.vue'
-import Dot from '../../components/Dot.vue'
-import { agents, automations, byModel, daily, deployment } from '../../samples'
 import { I18nT, useI18n } from 'vue-i18n'
+import { Copyable, Dot } from '../../components'
+import { agents, automations, byModel, daily, deployment } from '../../utils'
 
 const { t } = useI18n()
 

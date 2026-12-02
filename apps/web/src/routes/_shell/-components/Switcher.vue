@@ -10,8 +10,8 @@ import {
 } from '@console/shadcn/components/dropdown-menu'
 import { Link } from '@tanstack/vue-router'
 import { useI18n } from 'vue-i18n'
-import Dot from '../../../components/Dot.vue'
-import { deployment, deployments } from '../../../samples'
+import { Dot } from '../../../components'
+import { deployment, deployments } from '../../../utils'
 
 const { t } = useI18n()
 </script>

@@ -10,8 +10,8 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Page, Tag } from '@console/components'
-import { bases, documents } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { bases, documents } from '../../utils'
 
 const { t } = useI18n()
 </script>

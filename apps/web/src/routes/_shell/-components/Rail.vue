@@ -15,8 +15,8 @@ import { Popover, PopoverContent, PopoverTrigger } from '@console/shadcn/compone
 import { Tooltip, TooltipContent, TooltipTrigger } from '@console/shadcn/components/tooltip'
 import { Link } from '@tanstack/vue-router'
 import { useI18n } from 'vue-i18n'
-import Logo from '../../../components/Logo.vue'
-import { notifications } from '../../../samples'
+import { Logo } from '../../../components'
+import { notifications } from '../../../utils'
 import { useArea, useAreas } from './menu'
 
 const emit = defineEmits<{ command: [] }>()

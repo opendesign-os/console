@@ -9,8 +9,8 @@ import { Label } from '@console/shadcn/components/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@console/shadcn/components/select'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { Page } from '@console/components'
-import { deployments, keys } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { deployments, keys } from '../../../utils'
 
 const { t } = useI18n()
 

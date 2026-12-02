@@ -9,10 +9,9 @@ import { Label } from '@console/shadcn/components/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@console/shadcn/components/select'
 import { Switch } from '@console/shadcn/components/switch'
 import { Page } from '@console/components'
-import Copyable from '../../components/Copyable.vue'
-import Section from '../../components/Section.vue'
-import { deployment, variables } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { Copyable, Section } from '../../components'
+import { deployment, variables } from '../../utils'
 
 const { t } = useI18n()
 </script>

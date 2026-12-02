@@ -18,7 +18,7 @@ import { Kbd } from '@console/shadcn/components/kbd'
 import { useSidebar } from '@console/shadcn/components/sidebar'
 import { Link } from '@tanstack/vue-router'
 import { useI18n } from 'vue-i18n'
-import { user, workspace, workspaces } from '../../../samples'
+import { user, workspace, workspaces } from '../../../utils'
 import { useActions, useArea, usePage } from './menu'
 
 const emit = defineEmits<{ search: [] }>()

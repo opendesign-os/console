@@ -10,7 +10,7 @@ import { Label } from '@console/shadcn/components/label'
 import { Skeleton } from '@console/shadcn/components/skeleton'
 import { Spinner } from '@console/shadcn/components/spinner'
 import { Switch } from '@console/shadcn/components/switch'
-import Notice from '../../components/Notice.vue'
+import { Notice } from '../../components'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()

@@ -9,8 +9,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Page, Tag } from '@console/components'
-import { members } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { members } from '../../../utils'
 
 const { t } = useI18n()
 

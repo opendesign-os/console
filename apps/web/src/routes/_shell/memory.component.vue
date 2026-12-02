@@ -10,8 +10,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@console/shadcn/compon
 import { Textarea } from '@console/shadcn/components/textarea'
 import { Page } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import { memories, namespaces, people } from '../../samples'
 import { useI18n } from 'vue-i18n'
+import { memories, namespaces, people } from '../../utils'
 
 const { t } = useI18n()
 

@@ -4,8 +4,8 @@ import { Button } from '@console/shadcn/components/button'
 import { Progress } from '@console/shadcn/components/progress'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@console/shadcn/components/table'
 import { Page, Panel, Tag } from '@console/components'
-import { invoices } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { invoices } from '../../../utils'
 
 const { t } = useI18n()
 

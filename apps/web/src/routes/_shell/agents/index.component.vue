@@ -6,8 +6,8 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { Tabs, TabsList, TabsTrigger } from '@console/shadcn/components/tabs'
 import { Page, Tag } from '@console/components'
 import { Link } from '@tanstack/vue-router'
-import { agents, graphs } from '../../../samples'
 import { useI18n } from 'vue-i18n'
+import { agents, graphs } from '../../../utils'
 
 const { t } = useI18n()
 
